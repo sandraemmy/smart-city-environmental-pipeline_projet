@@ -1,0 +1,15 @@
+# Python virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# Local Data files (Never push big data to GitHub)
+data/incoming/sensor_data.jsonl
+data/errors/*
+data/alerts/*
+data/checkpoint/*
+data/parquet/batch/*
+
+# IDE settings
+.idea/
+.vscode/

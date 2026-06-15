@@ -1,0 +1,21 @@
+product_id,product_name,category,price,warehouse_id,stock_qty
+P101,Laptop,Electronics,999.99,W001,45
+P102,Phone,Electronics,599.99,W001,78
+P103,Tablet,Electronics,399.99,W001,62
+P104,Headphones,Electronics,99.99,W002,215
+P105,Monitor,Electronics,249.99,W002,98
+P106,Keyboard,Accessories,49.99,W002,180
+P107,Mouse,Accessories,29.99,W003,245
+P108,USB Cable,Accessories,9.99,W003,500
+P109,Laptop Stand,Accessories,39.99,W002,120
+P110,Screen Protector,Accessories,14.99,W003,340
+P111,Phone Case,Accessories,19.99,W003,290
+P112,Charging Cable,Accessories,12.99,W001,400
+P113,Power Bank,Electronics,69.99,W002,87
+P114,Web Camera,Electronics,79.99,W001,54
+P115,Microphone,Electronics,129.99,W002,38
+P116,External SSD,Electronics,159.99,W001,72
+P117,USB Hub,Accessories,34.99,W003,156
+P118,HDMI Cable,Accessories,11.99,W002,380
+P119,Desk Lamp,Accessories,44.99,W003,65
+P120,Document Scanner,Electronics,199.99,W001,28

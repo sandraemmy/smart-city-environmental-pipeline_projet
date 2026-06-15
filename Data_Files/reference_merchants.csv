@@ -1,0 +1,26 @@
+merchant_id,merchant_name,merchant_category,city,risk_score,verification_status
+M101,Electronics Store,Electronics,Mumbai,2,verified
+M102,Coffee Shop,Food,Delhi,1,verified
+M103,Jewelry Store,Luxury,Bangalore,5,verified
+M104,Grocery Mart,Groceries,Mumbai,1,verified
+M105,Diamond Merchant,Luxury,Hyderabad,6,verified
+M106,Travel Agency,Travel,Delhi,3,verified
+M107,Watch Store,Luxury,Chennai,5,verified
+M108,Department Store,Retail,Kolkata,2,verified
+M109,Fashion Boutique,Fashion,Bangalore,2,verified
+M110,Car Dealership,Automotive,Mumbai,4,verified
+M111,Restaurant,Food,Hyderabad,1,verified
+M112,Gift Shop,Luxury,Jaipur,4,verified
+M113,Movie Theater,Entertainment,Pune,1,verified
+M114,Real Estate,Property,Lucknow,3,verified
+M115,Gas Station,Fuel,Mumbai,1,verified
+M116,Premium Store,Luxury,Ahmedabad,5,verified
+M117,Hotel,Travel,Delhi,2,verified
+M118,Luxury Watch,Luxury,Surat,6,verified
+M119,Jewelry Store,Luxury,Mumbai,5,verified
+M120,Gaming Store,Electronics,Hyderabad,2,verified
+M121,Jewelry Store,Luxury,Delhi,5,verified
+M122,Gym,Fitness,Kolkata,1,verified
+M123,Online Store,Retail,Unknown,8,unverified
+M124,Overseas Shop,Retail,Foreign,7,unverified
+M125,Suspicious Merchant,Luxury,Unknown,9,unverified
